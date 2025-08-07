@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SHOBHA FOODS - User Details Form</title>
+    <style>
+        body {
+            background: #f5f7fa;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 360px;
+            margin: 60px auto 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.09);
+            padding: 32px;
+        }
+        h2, h1 {
+            text-align: center;
+        }
+        h1 {
+            margin-top: 0;
+            font-size: 2rem;
+            color: #31708e;
+            letter-spacing: 2px;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        form label {
+            display: block;
+            margin-top: 18px;
+            font-weight: 600;
+            color: #333;
+        }
+        form input[type="text"] {
+            width: 98%;
+            padding: 8px;
+            margin-top: 6px;
+            border: 1px solid #b1b9c4;
+            outline: none;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 1em;
+            margin-bottom: 10px;
+            background: #f7fafc;
+            transition: 0.2s border;
+        }
+        form input[type="text"]:focus {
+            border: 1.5px solid #4fc3f7;
+            background: #fff;
+        }
+        form input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            margin-top: 24px;
+            border: none;
+            background: #31708e;
+            color: white;
+            font-weight: 700;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        form input[type="submit"]:hover {
+            background: #22556e;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 24px;
+            color: #8b8b8b;
+            font-size: 0.93em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SHOBHA FOODS</h1>
+        <h2>Enter Your Details</h2>
+        <form action="/" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="gender">Gender:</label>
+            <input type="text" id="gender" name="gender" required>
+
+            <label for="contact">Contact Number:</label>
+            <input type="text" id="contact" name="contact" required>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+    <div class="footer">© 2025 SHOBHA FOODS</div>
+</body>
+</html>
